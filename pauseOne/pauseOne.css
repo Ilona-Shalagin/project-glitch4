@@ -1,0 +1,38 @@
+#box{
+    display: flex;
+    justify-content: center;
+}
+#countdown{
+    font-size: 60px;
+    margin-top: 100px;
+    border-radius: 20px;
+    padding: 20px;
+    background:#BBF1FA;
+}
+#myVideo{
+    position: fixed;
+    min-width: 100%;
+    min-height: 100%;
+    top:0;
+    right:0;
+    z-index: -10;
+}
+
+#myButton{
+  display:none;
+}
+
+@media all and ( max-width:500px )  {
+
+#myButton{
+  display:block;
+  padding:10px;
+  background:#FF8243;
+  border-radius:20px;
+}
+body{
+  background:#3D2C8D;
+}
+}
+
+
